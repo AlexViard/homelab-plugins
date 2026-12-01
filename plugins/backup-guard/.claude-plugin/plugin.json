@@ -1,0 +1,13 @@
+{
+  "name": "backup-guard",
+  "description": "Backups and disk health for a homelab or NAS: a real 3-2-1 strategy, SMART and RAID checks, and a guard against commands that destroy disks or backups.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Alex Viard",
+    "url": "https://github.com/AlexViard"
+  },
+  "homepage": "https://github.com/AlexViard/homelab-plugins/tree/main/plugins/backup-guard",
+  "repository": "https://github.com/AlexViard/homelab-plugins",
+  "license": "MIT",
+  "keywords": ["backup", "restic", "borg", "smart", "raid", "nas", "homelab"]
+}

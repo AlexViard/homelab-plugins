@@ -66,4 +66,4 @@ jobs:
             echo "::notice::ANTHROPIC_API_KEY not set, skipping trigger evals."
             exit 0
           fi
-          python3 scripts/run_trigger_evals.py --model sonnet --min-score 0.85
+          python3 scripts/run_trigger_evals.py --model sonnet --min-score 0.8

@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Claude Code plugins for self-hosters: homelab networking, NAS stacks, media servers and backups.",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
@@ -27,6 +27,41 @@
         "reverse-proxy"
       ],
       "source": "./plugins/homelab-network"
+    },
+    {
+      "name": "nas-stack",
+      "description": "Run self-hosted services on a NAS with Docker Compose: clean stacks, safe updates, and a guard against commands that wipe volumes.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Alex Viard"
+      },
+      "category": "devops",
+      "keywords": [
+        "nas",
+        "docker",
+        "docker-compose",
+        "self-hosted",
+        "homelab"
+      ],
+      "source": "./plugins/nas-stack"
+    },
+    {
+      "name": "backup-guard",
+      "description": "Backups and disk health for a homelab or NAS: a real 3-2-1 strategy, SMART and RAID checks, and a guard against commands that destroy disks or backups.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Alex Viard"
+      },
+      "category": "devops",
+      "keywords": [
+        "backup",
+        "restic",
+        "borg",
+        "smart",
+        "raid",
+        "nas"
+      ],
+      "source": "./plugins/backup-guard"
     }
   ]
 }

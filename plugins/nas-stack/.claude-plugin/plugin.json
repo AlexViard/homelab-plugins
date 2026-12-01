@@ -1,0 +1,13 @@
+{
+  "name": "nas-stack",
+  "description": "Run self-hosted services on a NAS with Docker Compose: clean stacks, safe updates, and a guard against commands that wipe volumes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Alex Viard",
+    "url": "https://github.com/AlexViard"
+  },
+  "homepage": "https://github.com/AlexViard/homelab-plugins/tree/main/plugins/nas-stack",
+  "repository": "https://github.com/AlexViard/homelab-plugins",
+  "license": "MIT",
+  "keywords": ["nas", "docker", "docker-compose", "self-hosted", "homelab", "ugreen", "synology"]
+}

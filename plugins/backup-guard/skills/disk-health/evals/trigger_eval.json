@@ -1,0 +1,14 @@
+[
+  {"query": "Is my disk dying? Reallocated_Sector_Ct is at 24 in smartctl", "should_trigger": true},
+  {"query": "My NAS says the RAID is degraded, what should I do?", "should_trigger": true},
+  {"query": "Check the health of the drives in my home server", "should_trigger": true},
+  {"query": "cat /proc/mdstat shows [U_], is that bad?", "should_trigger": true},
+  {"query": "How do I replace a failing disk in my mdadm RAID 1 without losing data?", "should_trigger": true},
+  {"query": "Set up alerts so I know when a disk in my NAS starts failing", "should_trigger": true},
+
+  {"query": "How should I back up my NAS to the cloud?", "should_trigger": false},
+  {"query": "My Linux root partition is full, what can I delete?", "should_trigger": false},
+  {"query": "Benchmark the read speed of my SSD", "should_trigger": false},
+  {"query": "Partition a new disk for a fresh Debian install", "should_trigger": false},
+  {"query": "Which ports are open on my NAS?", "should_trigger": false}
+]

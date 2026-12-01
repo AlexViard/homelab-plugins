@@ -1,0 +1,14 @@
+[
+  {"query": "Update all my containers to the latest version safely", "should_trigger": true},
+  {"query": "Should I install Watchtower to auto-update my homelab containers?", "should_trigger": true},
+  {"query": "Immich broke after docker compose pull, how do I roll back?", "should_trigger": true},
+  {"query": "Which of my self-hosted images are outdated?", "should_trigger": true},
+  {"query": "How do I upgrade Nextcloud by two major versions in docker compose without losing data?", "should_trigger": true},
+  {"query": "I updated Jellyfin and now it won't start, logs mention a database migration", "should_trigger": true},
+
+  {"query": "Write a docker compose stack to run Immich on my NAS", "should_trigger": false},
+  {"query": "How do I update Debian packages with apt?", "should_trigger": false},
+  {"query": "Update my npm dependencies and fix the breaking changes", "should_trigger": false},
+  {"query": "My RAID array is degraded, what do I do?", "should_trigger": false},
+  {"query": "Write a GitHub Actions workflow that builds and pushes my Docker image", "should_trigger": false}
+]

@@ -1,0 +1,17 @@
+{
+  "description": "Disk guard: asks for confirmation before commands that erase disks, arrays or backup repositories",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/disk_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

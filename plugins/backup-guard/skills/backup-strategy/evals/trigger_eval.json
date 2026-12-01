@@ -1,0 +1,14 @@
+[
+  {"query": "How should I back up my NAS? I have RAID 1, is that enough?", "should_trigger": true},
+  {"query": "Set up restic to back up my photos to Backblaze B2", "should_trigger": true},
+  {"query": "How do I back up the Postgres database of my Immich container?", "should_trigger": true},
+  {"query": "What's a good 3-2-1 backup plan for a homelab with 4 TB of photos and 10 TB of movies?", "should_trigger": true},
+  {"query": "Borg or restic for backing up my home server to a friend's machine?", "should_trigger": true},
+  {"query": "How can I be sure my backups can actually be restored?", "should_trigger": true},
+
+  {"query": "Is my disk dying? Here's the smartctl output", "should_trigger": false},
+  {"query": "Write a docker compose stack to run Immich on my NAS", "should_trigger": false},
+  {"query": "Configure AWS Backup for our RDS instances", "should_trigger": false},
+  {"query": "Git: how do I recover a commit I deleted?", "should_trigger": false},
+  {"query": "Sync my Obsidian notes between my phone and laptop", "should_trigger": false}
+]

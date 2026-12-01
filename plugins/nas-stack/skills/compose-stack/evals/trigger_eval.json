@@ -1,0 +1,15 @@
+[
+  {"query": "Write a docker compose stack to run Immich on my NAS", "should_trigger": true},
+  {"query": "I want to move Jellyfin from the UGREEN app center to docker compose", "should_trigger": true},
+  {"query": "My Jellyfin container can't read my /volume1/media share, permission denied", "should_trigger": true},
+  {"query": "How should I organize my compose files for all the services on my home server?", "should_trigger": true},
+  {"query": "Add Vaultwarden to my homelab, with the data on my storage pool", "should_trigger": true},
+  {"query": "What PUID and PGID should I put for my Paperless container on the NAS?", "should_trigger": true},
+
+  {"query": "Write a Dockerfile for my Node.js API", "should_trigger": false},
+  {"query": "Deploy this app to Kubernetes with a Helm chart", "should_trigger": false},
+  {"query": "Update all my containers to the latest version safely", "should_trigger": false},
+  {"query": "Which ports are open on my NAS?", "should_trigger": false},
+  {"query": "How do I back up my photos to Backblaze?", "should_trigger": false},
+  {"query": "Explain what a Docker volume is", "should_trigger": false}
+]
