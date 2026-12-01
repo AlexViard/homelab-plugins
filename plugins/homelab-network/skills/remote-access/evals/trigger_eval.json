@@ -1,0 +1,16 @@
+[
+  {"query": "How can I watch my Jellyfin library when I'm away from home?", "should_trigger": true},
+  {"query": "Tailscale or WireGuard for accessing my homelab remotely?", "should_trigger": true},
+  {"query": "I'm behind CGNAT on a 5G box, how do I reach my NAS from outside?", "should_trigger": true},
+  {"query": "Set up Caddy as a reverse proxy with HTTPS for my self-hosted apps", "should_trigger": true},
+  {"query": "Should I port-forward 8096 on my router to share Jellyfin with my family?", "should_trigger": true},
+  {"query": "Is Cloudflare Tunnel a good idea for exposing Home Assistant?", "should_trigger": true},
+  {"query": "I bought a domain, how do I get Let's Encrypt certificates for my home services?", "should_trigger": true},
+
+  {"query": "Which ports are currently open on this server?", "should_trigger": false},
+  {"query": "Configure the company's GlobalProtect VPN for remote employees", "should_trigger": false},
+  {"query": "Set up an AWS Application Load Balancer in front of my ECS service", "should_trigger": false},
+  {"query": "Fix the CORS error in my Express API", "should_trigger": false},
+  {"query": "How do I add a new library in Jellyfin?", "should_trigger": false},
+  {"query": "Write a docker compose file for Postgres and pgAdmin", "should_trigger": false}
+]

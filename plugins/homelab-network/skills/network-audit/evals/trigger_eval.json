@@ -1,0 +1,17 @@
+[
+  {"query": "What ports are open on my NAS and who can reach them?", "should_trigger": true},
+  {"query": "Can you audit the firewall on my Debian home server?", "should_trigger": true},
+  {"query": "I use ufw but my Jellyfin container still seems reachable from outside, why?", "should_trigger": true},
+  {"query": "Check if my docker compose stack exposes anything to the internet", "should_trigger": true},
+  {"query": "Harden the network side of my homelab box", "should_trigger": true},
+  {"query": "Is my SSH config safe? The server is port-forwarded on my router", "should_trigger": true},
+  {"query": "List everything listening on 0.0.0.0 on this machine and tell me what's risky", "should_trigger": true},
+  {"query": "My nftables ruleset is a mess, can you review what it actually allows?", "should_trigger": true},
+
+  {"query": "Set up Tailscale so I can reach my NAS from my phone", "should_trigger": false},
+  {"query": "Review this React component for bugs", "should_trigger": false},
+  {"query": "Write a Terraform module for an AWS VPC with private subnets", "should_trigger": false},
+  {"query": "Explain the difference between TCP and UDP", "should_trigger": false},
+  {"query": "My Jellyfin transcoding is slow, how do I enable hardware acceleration?", "should_trigger": false},
+  {"query": "Write a bash script that backs up my photos to an external drive", "should_trigger": false}
+]

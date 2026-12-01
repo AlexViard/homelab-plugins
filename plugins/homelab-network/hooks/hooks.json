@@ -1,0 +1,17 @@
+{
+  "description": "Lockout guard: asks for confirmation before commands that can cut off remote access (firewall flushes, SSH restarts, interfaces down)",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/lockout_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

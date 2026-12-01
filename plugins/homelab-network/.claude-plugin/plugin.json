@@ -1,0 +1,13 @@
+{
+  "name": "homelab-network",
+  "description": "Audit your homelab network, design safe remote access (VPN, reverse proxy, TLS) and avoid locking yourself out of a remote box.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Alex Viard",
+    "url": "https://github.com/AlexViard"
+  },
+  "homepage": "https://github.com/AlexViard/homelab-plugins/tree/main/plugins/homelab-network",
+  "repository": "https://github.com/AlexViard/homelab-plugins",
+  "license": "MIT",
+  "keywords": ["homelab", "self-hosted", "network", "firewall", "wireguard", "tailscale", "reverse-proxy"]
+}
